@@ -1,0 +1,24 @@
+package com.leen.model.user.dtos;
+
+import io.swagger.annotations.ApiModelProperty;
+import lombok.Data;
+
+/**
+ * @author Leen
+ * @date 2025-12-29 00:44:28
+ */
+@Data
+public class LoginDto {
+
+    /**
+     * 手机号
+     */
+    @ApiModelProperty(value = "手机号",required = true)
+    private String phone;
+
+    /**
+     * 密码
+     */
+    @ApiModelProperty(value = "密码",required = true)
+    private String password;
+}

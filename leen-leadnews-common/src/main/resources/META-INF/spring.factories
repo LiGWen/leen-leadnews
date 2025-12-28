@@ -1,2 +1,4 @@
 org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
-  com.leen.common.exception.ExceptionCatch
+  com.leen.common.exception.ExceptionCatch,\
+  com.leen.common.swagger.Swagger2Configuration,\
+  com.leen.common.swagger.SwaggerConfiguration
